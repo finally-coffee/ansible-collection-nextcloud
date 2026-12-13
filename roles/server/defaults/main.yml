@@ -3,9 +3,9 @@ nextcloud_major_version: 33
 nextcloud_versions:
   31: "31.0.14"
   32: "32.0.15"
-  33: "33.0.11"
-  34: "34.0.6"
-  35: "35.0.3"
+  33: "33.0.12"
+  34: "34.0.7"
+  35: "35.0.4"
 nextcloud_version: "{{ nextcloud_versions[nextcloud_major_version] }}"
 nextcloud_user: nextcloud
 nextcloud_basepath: /opt/nextcloud
